@@ -1,0 +1,42 @@
+# sci-text-review
+
+An agent skill for reviewing scientific prose (thesis chapters, papers, reports) against its sources. The agent checks every cited sentence against the cited passage, flags and rewrites improper paraphrasing (including sentence-by-sentence translation), places citations and pinpoints so their scope is clear, and removes an AI-generated tone from the style. It reports the changed passages and a table of the cited passages, which the author can use to highlight them in the source PDFs.
+
+Written for Claude Code; the `SKILL.md` format is also read by other agents.
+
+## Contents
+
+- `SKILL.md`: the review workflow.
+- `reference/paraphrasing.md`: proper vs. improper paraphrasing, with a checklist and ways to rebuild a sentence.
+- `reference/citations.md`: citation placement in numeric styles and pinpoints.
+- `reference/table-format.md`: the citation table.
+- `reference/writing.md`: rules for new or reworked passages, including results chapters and notation.
+- `reference/style.md`: style rules, with a section on German prose. They are the fallback when no humanizer is used.
+
+For the style pass the skill works best with a humanizer, an MCP server or skill that measures sentence lengths and burstiness or flags typical AI vocabulary. If none is available, the agent suggests setting one up the first time and falls back to the manual rules only if you decline. Options include:
+
+- [blader/humanizer](https://github.com/blader/humanizer): removes signs of AI-generated writing.
+- [MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop): removes named AI writing tells, with a lint mode that audits without rewriting.
+- [forjd/better-writing](https://github.com/forjd/better-writing): rewrites AI-sounding prose without inventing facts.
+
+The skill expects source texts in `<temporary files>/sources/`. The companion skill [temp-files-management](https://github.com/Santuzius/temp-files-management-skill) defines that layout and how to extract PDFs and web pages into it; without it, the agent still follows the plain instruction.
+
+## Installation
+
+Clone the repository into the skills folder of your agent, under the skill's name:
+
+```sh
+git clone https://github.com/Santuzius/sci-text-review-skill.git ~/.claude/skills/sci-text-review
+```
+
+For a single project, use `<project>/.claude/skills/sci-text-review` instead. Start a new session and check that `sci-text-review` appears in `/skills`.
+
+A symbolic link from `~/.claude/skills/sci-text-review` to a clone elsewhere also works in recent Claude Code CLI versions, but discovery of linked skills has varied between versions and is reported not to work in the desktop app. If the skill does not appear, clone or copy it instead.
+
+## Usage
+
+Ask for a review of a section, for example "Review the citations and paraphrasing in chapter 2.3" or "Distill section 4 and check it against the sources". The agent loads the skill from its description. In Claude Code you can also call it directly with `/sci-text-review`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

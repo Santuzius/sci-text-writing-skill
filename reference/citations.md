@@ -1,0 +1,28 @@
+# Citation placement and pinpoints
+
+Written for numeric styles (IEEE, Vancouver), where a citation is a bracketed number and its scope is read from its position. The scope of a citation reaches back to the previous sentence end.
+
+## Placement
+
+- **Whole paragraph from one source**, even from several of its sections: one citation after the final period with all pinpoints, `… last sentence. [3, Sec. 2.1, 2.3 and 12.1]`. A citation after a period therefore means "the whole paragraph, and the paragraph ends here". Never put a citation after a period when the paragraph continues.
+- **Mixed paragraph** (several sources, or the writer's own sentences in between): a citation before the period of each sentence taken from a source. The writer's own sentences stay uncited between them.
+- **Before adding any citation, re-check the whole paragraph.** If the new citation makes every sentence come from the same source, remove the per-sentence citations and use one citation after the final period. Adding citations sentence by sentence without this check is the most common slip.
+- **Group by source where the content allows:** a run of sentences from one source can become its own short paragraph. A paragraph split this way must not open with a pronoun that points back across the break ("Its centre" → "The centre of the bootstrap distribution").
+- **List whose items share one source:** the citation goes before the colon of the introducing sentence.
+- **Display equations:** cite before the colon that introduces the equation, so the formula is covered, and fold the source's interpretation of the formula into that sentence. The writer's own connection follows after the equation as an uncited sentence. Never leave a citation alone after an equation, because the reader cannot tell what it covers.
+- **Every source-specific formula needs a citation**, including metrics and baseline models; a common name does not make a specific definition generic.
+- **Authors as subject:** use the author-naming form (`\textcite`) only when the authors act in the sentence ("Smith et al. show …"). When the source is only the origin ("according to …", "a rule of thumb"), cite normally before the period. Inside a paragraph cited as a whole, name the authors without a number (`\citeauthor`) and leave the number to the final citation.
+- **Tables and figures adapted from a source:** "after [n, Fig. 4]" in the long caption, not in the running text. The short caption for the list of figures stays without a citation.
+- **Common knowledge** for the intended reader needs no citation; over-citing basics reads as padding. Facts the reader cannot check without the source always need one.
+
+## Pinpoints
+
+- **Number only** when the sentence reflects the source as a whole: its main contribution or result, the existence of a model or method, who uses it. The same applies to sources without internal structure (model cards, web pages, leaderboards, data sets).
+- **With a pinpoint** when the sentence relies on a specific place: a number, a table value, a definition, a formula, a hyperparameter, a statement from one section. Always for books and long surveys.
+- **Form:** section numbers by default; table, figure or equation numbers when the value is exactly there; pages only for documents without numbered sections; paragraph signs for laws and regulations; appendix labels for appendices; chapter only for a whole chapter. Use the abbreviations of the document's language (English "Sec.", "p.", "App."; German "Abschn.", "S.", "Anh.").
+- **Pages:** if the printed page differs from the PDF page, record both in the citation table ("9 / 218148").
+- **Verify the pinpoint in the source text.** The section must actually contain the passage; when a sentence draws on two places, give both.
+
+## Cross-references inside the text
+
+A reference from a section to the immediately preceding or following section of the same level can be written out ("in the next section") instead of being linked. From a subsection the link stays, because "the next section" would be ambiguous there.

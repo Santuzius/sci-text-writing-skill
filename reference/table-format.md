@@ -1,0 +1,19 @@
+# Citation table
+
+The author uses this table to find and highlight the cited passages in the source PDFs. Write the headings and notes in the language of the document under review.
+
+Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to the PDFs in the reference manager. Where a cell holds one number, the printed page equals the PDF page."
+
+| Sentence in <file> | Citation in text | PDF / printed page | Section | Passage to mark (verbatim) |
+|---|---|---|---|---|
+| Self-consumption is the share of … the owner uses directly. | Luthander et al., Sec. 1 and 1.1 | 2 / 81 | 1 Introduction | "Self-consumption is in this paper defined as …" |
+| Raising it pays off when … | ibid. | 2 / 81 | 1.1 | "since the FiT fell below the retail price …" |
+| Only consumers with … can use this. | no citation | – | – | own conclusion |
+
+- **Sentence:** the wording of the text itself (start … end, or the clause the row covers), never a line number with a paraphrase.
+- **Citation:** a readable short form (author, pinpoint), "ibid." when the row above has the same citation; no LaTeX keys.
+- **One row per supported part:** split a sentence into several rows when different source passages back its parts. Uncited sentences of the writer get a "no citation" row with the reason (own conclusion, common knowledge, cross-reference).
+- **Pages:** one number when the PDF page equals the printed page, otherwise "PDF / printed". Web pages "web page", web books "web book, ch. N".
+- **Section:** number plus heading where short ("1 Introduction", "§ 19 (2) sentence 1").
+- **Passage:** a complete quoted sentence or clause; long ones as start … end, enough to find and highlight it.
+- Findings and fixes go below the table, not into it.

@@ -1,0 +1,47 @@
+---
+name: sci-text-review
+description: Review scientific prose (thesis chapters, papers, reports) against its sources. Checks every cited claim against the source text, catches improper paraphrasing including sentence-by-sentence translation, places citations and pinpoints correctly, reports a citation table for marking the sources, and removes an AI-generated tone from the style. Use when asked to review, distill, shorten or check the citations or paraphrasing of a scientific text.
+---
+
+# Scientific text review
+
+A review checks four things for every sentence that borrows from a source: it is **supported** by the passage it cites, the **pinpoint** leads to that passage, the wording is a **proper paraphrase**, and the citation is **placed** so the reader knows what it covers. A style pass follows. The author reads the diffs, so the result must be traceable: changed passages as snippets and a table of the cited passages.
+
+## Workflow
+
+1. **Read the target file fresh from disk** before every edit. Authors often edit in parallel; never edit from an earlier read.
+2. **Collect the source texts.** For every citation key in the section, find the source text the citation points to. Keep text extractions in `<temporary files>/sources/<citekey>.txt`. If a skill for managing temporary files is available, follow its layout and extraction steps. Locate the original via the bibliography entry (the reference manager's `file` field, DOI or URL). Check against these local copies, never against memory or an abstract.
+3. **Check each borrowed sentence** against its exact source passage:
+   - *Support:* the claim, numbers, scope and certainty match the source. Flag overstatement ("always", superlatives, "only"), dropped conditions and claims the source does not make.
+   - *Pinpoint:* section, appendix, table or page where the passage actually is (see [reference/citations.md](reference/citations.md)).
+   - *Paraphrase:* the sentence skeleton is the writer's own, not the source's with swapped words (see [reference/paraphrasing.md](reference/paraphrasing.md)).
+   - *Placement:* the citation covers exactly the sentences taken from the source (see [reference/citations.md](reference/citations.md)).
+   - *Uncited sentences:* each is either the writer's own reasoning, visibly derived from cited neighbours, or common knowledge for the intended reader. A gut-feeling claim without a source needs a source or goes.
+4. **Fix or propose.** If the author asked for direct edits, apply wording, citation and style fixes directly and report them. Decisions about content (dropping a statement, changing a claim's scope, adding a new source) are the author's: ask one question. New sources go through the author's reference manager, not into the bibliography by hand.
+5. **Style pass with a humanizer.** Use a humanizer, an MCP server or skill (a tool that measures sentence lengths, burstiness, colons and semicolons and flags typical AI vocabulary, ideally with an editable word list for the document's language):
+   - If one is available, run it on each changed file and act on its hits where they are real; a hit is a hint, not a ban.
+   - If none is available, the first time in a project suggest to the user to set one up and use it, and wait for the answer. Ask once per project and remember the answer (in the project's memory, if the agent has one).
+   - Only if the user declines, apply the rules in [reference/style.md](reference/style.md) by hand. They also define the targets the humanizer's numbers are read against.
+6. **Build once per batch.** After a section or before a commit, compile and check for undefined references and citations and for overfull lines in the changed files. Do not rebuild after every single wording fix.
+7. **Report:** the changed passages as code snippets, then the citation table ([reference/table-format.md](reference/table-format.md)), then findings that need the author's decision. One plain line per issue with its reason.
+
+## Writing or rewording
+
+New or reworked passages follow [reference/writing.md](reference/writing.md): length set by the request verb, tables over prose for comparisons, an outline first only for complex explanations, results that rest only on what the reader sees, and notation conventions.
+
+## Distilling a section
+
+When the author asks to shorten ("distill") a section, in addition to the checks above:
+
+- Drop what the section does not need for its purpose: repeated statements, application details that belong in the methods chapter, justifications of alternatives that were never used, headings with a single child.
+- Merge a run of sentences from one source into a short paragraph with one citation; keep interleaved sources in a mixed paragraph.
+- Move a sentence to where it is used rather than keeping a bridge that only announces it.
+- Keep defined terms of the field and terms the text has already introduced (for example a term defined in an earlier section). Shortening must not replace them with vaguer words.
+
+## Large sections
+
+For a long section, subagents can compare sentences with sources in parallel. Give each the paraphrasing rule, the source paths and the instruction to report only borderline and improper items with the source passage verbatim. Verify every finding against the source yourself before editing; a subagent's verdict is a lead, not a result.
+
+## Judging the author's own text
+
+When the author asks whether their wording is right: judge it against the source and the rules, not against how you would phrase it. Correct in substance means correct; say so in one line. Propose a change only for a factual error, a broken rule, a misattributed source or a sentence the reader cannot follow.
