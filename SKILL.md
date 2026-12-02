@@ -1,9 +1,9 @@
 ---
-name: sci-text-review
-description: Review scientific prose (thesis chapters, papers, reports) against its sources. Checks every cited claim against the source text, catches improper paraphrasing including sentence-by-sentence translation, places citations and pinpoints correctly, reports a citation table for marking the sources, and removes an AI-generated tone from the style. Use when asked to review, distill, shorten or check the citations or paraphrasing of a scientific text, and when writing or rewording passages of one.
+name: sci-text-writing
+description: Write and review scientific prose (thesis chapters, papers, reports) against its sources. Checks every cited claim against the source text, catches improper paraphrasing including sentence-by-sentence translation, places citations and pinpoints correctly, reports a citation table for marking the sources, and removes an AI-generated tone from the style. Use when asked to write, reword, review, distill, shorten or check the citations or paraphrasing of a scientific text.
 ---
 
-# Scientific text review
+# Writing and reviewing scientific text
 
 A review checks four things for every sentence that borrows from a source: it is **supported** by the passage it cites, the **pinpoint** leads to that passage, the wording is a **proper paraphrase**, and the citation is **placed** so the reader knows what it covers. A style pass follows. The author reads the diffs, so the result must be traceable: changed passages as snippets and a table of the cited passages.
 
