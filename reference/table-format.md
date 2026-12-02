@@ -14,6 +14,7 @@ Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to 
 - **Citation:** a readable short form (author, pinpoint), "ibid." when the row above has the same citation; no LaTeX keys.
 - **One row per supported part:** split a sentence into several rows when different source passages back its parts. Uncited sentences of the writer get a "no citation" row with the reason (own conclusion, common knowledge, cross-reference).
 - **Pages:** one number when the PDF page equals the printed page, otherwise "PDF / printed". Web pages "web page", web books "web book, ch. N".
+- **Code sources** (repositories, software): in place of pages give the version or commit, in place of the section the file path and line numbers (`buildings_bench/models/persistence.py`, lines 18–21), and quote the relevant code lines verbatim as the passage.
 - **Section:** number plus heading where short ("1 Introduction", "§ 19 (2) sentence 1").
 - **Passage:** a complete quoted sentence or clause; long ones as start … end, enough to find and highlight it.
 - Findings and fixes go below the table, not into it.
