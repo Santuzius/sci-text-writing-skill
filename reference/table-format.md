@@ -14,7 +14,7 @@ Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to 
 - **Citation:** a readable short form (author, pinpoint), "ibid." when the row above has the same citation; no LaTeX keys.
 - **One row per supported part:** split a sentence into several rows when different source passages back its parts. Uncited sentences of the writer get a "no citation" row with the reason (own conclusion, common knowledge, cross-reference).
 - **Pages:** one number when the PDF page equals the printed page, otherwise "PDF / printed". Web pages "web page", web books "web book, ch. N".
-- **Code sources** (repositories, software): in place of pages give the version and short commit hash, in place of the section the file path followed by a short `[Link]` to the file at that commit with the line anchors, and in the passage column the line ranges, each with a short label of what they hold instead of the code itself (`6 – defaults 20/300/10000, 41–49 – rule`).
+- **Code sources** (repositories, software): in place of pages give the version and short commit hash, in place of the section the file path followed by a short `[Link]` to the file with the line anchors, pinned to the release tag where one exists (`blob/v2.0.0/…#L18-L21`) and to the full commit hash otherwise, and in the passage column the line ranges, each with a short label of what they hold instead of the code itself (`6 – defaults 20/300/10000, 41–49 – rule`).
 - **Section:** number plus heading where short ("1 Introduction", "§ 19 (2) sentence 1").
 - **Passage:** a complete quoted sentence or clause; long ones as start … end, enough to find and highlight it.
 - Findings and fixes go below the table, not into it.
