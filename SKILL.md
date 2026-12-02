@@ -24,7 +24,7 @@ A review checks four things for every sentence that borrows from a source: it is
    - If none is available, the first time in a project suggest to the user to set one up and use it, and wait for the answer. Ask once per project and remember the answer (in the project's memory, if the agent has one).
    - Only if the user declines, apply the rules in [reference/style.md](reference/style.md) by hand. They also define the targets the humanizer's numbers are read against.
 6. **Build once per batch.** After a section or before a commit, compile and check for undefined references and citations and for overfull lines in the changed files. Do not rebuild after every single wording fix.
-7. **Report:** the changed passages as code snippets, then the findings that need the author's decision, one plain line per issue with its reason. Settle these open points with the author first; give the citation table ([reference/table-format.md](reference/table-format.md)) only once they are resolved, so it shows the final wording and is not output twice.
+7. **Report:** the changed passages as code snippets, then the findings that need the author's decision, one plain line per issue with its reason. Before listing a point as open, settle everything you can check yourself (the source code behind a paper, another passage or appendix of the source, the documentation) and report only the result; open points are only decisions that belong to the author and questions the available material cannot answer. Settle these open points with the author first; give the citation table ([reference/table-format.md](reference/table-format.md)) only once they are resolved, so it shows the final wording and is not output twice.
 
 ## Writing or rewording
 
