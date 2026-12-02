@@ -12,10 +12,11 @@ Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to 
 
 - **Sentence:** the wording of the text itself (start … end, or the clause the row covers), never a line number with a paraphrase.
 - **Citation:** a readable short form (author, pinpoint), "ibid." when the row above has the same citation; no LaTeX keys.
-- **One row per supported part:** split a sentence into several rows when different source passages back its parts. Uncited sentences of the writer get a "no citation" row with the reason (own conclusion, common knowledge, cross-reference).
+- **One row per supported part:** split a sentence into several rows when different source passages back its parts.
+- **Every sentence of the section appears:** go through the section sentence by sentence; each uncited sentence of the writer gets its own "no citation" row with the reason (own conclusion, own example, common knowledge, definition, cross-reference, transition). These rows are a fixed part of the table, not an optional extra, so the author sees which sentences carry no source.
 - **Pages:** one number when the PDF page equals the printed page, otherwise "PDF / printed". Web pages "web page", web books "web book, ch. N".
 - **Code sources** (repositories, software): in place of pages give the version and short commit hash, in place of the section the file path followed by a short `[Link]` to the file with the line anchors, pinned to the release tag where one exists (`blob/v2.0.0/…#L18-L21`) and to the full commit hash otherwise, and in the passage column the line ranges, each with a short label of what they hold instead of the code itself (`6 – defaults 20/300/10000, 41–49 – rule`).
 - **Section:** number plus heading where short ("1 Introduction", "§ 19 (2) sentence 1").
-- **Passage:** a complete quoted sentence or clause; long ones as start … end, enough to find and highlight it.
+- **Passage:** every quote shows where the highlight starts and where it ends: a complete sentence or clause, or a long one as „start … end“ with real words on both sides of the ellipsis. Never a quote that begins or ends with an ellipsis („(1) a probabilistic surrogate model …“), because the end of the highlight is then unclear. Several separate passages are joined with " + " („A … B“ + „C … D“), each with its own start and end, and each is marked separately.
 - Findings and fixes go below the table, not into it.
 - **Large tables** (a long section, dozens of rows): do not print them whole in the chat. Either give them piece by piece (one subsection per message) or write them to a separate Markdown file in the temporary-files folder (for example `temp/<file>_citations.md`) and name the file, so a repeated output does not cost the whole table again.
