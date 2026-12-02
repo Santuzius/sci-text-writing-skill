@@ -4,7 +4,7 @@ Rules for new or reworked passages, in addition to [style.md](style.md).
 
 ## Scope and length
 
-- **The request verb sets the length.** "Mention" means half a sentence, "introduce" one or two sentences, "explain" a paragraph. If the content does not fit that length, say so instead of writing more.
+- **The request verb sets the length**, in English or German: "mention"/"erwähnen" means half a sentence, "introduce"/"einführen" one or two sentences, "explain"/"erklären" a paragraph, and only then. If the content does not fit that length, say so instead of writing more.
 - **As much text as necessary, as little as possible**, strictest for headings and for table and figure captions.
 - **Write for the intended reader.** For an engineering thesis that is a reader with a bachelor's degree in the field: terms of the field may be assumed, statistics and machine-learning jargon must not stand unexplained.
 - **No defence against imagined reviewers.** Passages of the form "one could object … however" stay out of the running text unless they matter for the results. If one seems needed, add it as a comment and let the author decide.
@@ -14,7 +14,7 @@ Rules for new or reworked passages, in addition to [style.md](style.md).
 
 - **Tables over prose** wherever content compares or contrasts: two worlds, several cases, rules with conditions. Keep the remaining prose short.
 - **Outline first only for complex explanations** (several interlocking concepts, derivations): propose a bullet outline with the concept order and the source for each paragraph, wait for the author's approval, then write one complete draft. Ordinary sections are written directly.
-- **Order of explanation:** the true quantity and the relation it obeys, then what it means (interpretation, example, figure), then how it is computed from data. In statistics, define the population quantity before its estimator.
+- **Order of explanation:** the true quantity and the relation it obeys, then what it means (interpretation, example, figure), then how it is computed from data. In statistics, define the population quantity (R(τ), ρ_τ, σ²) and its formula before its estimator (R̂(τ), r_τ, s²), and label illustrations with the true values. Elsewhere the same order holds: the model or principle before its effect, the effect before the practical calculation or implementation.
 - **Restructuring is allowed** when it makes the text flow better: reorder paragraphs, turn an enumeration into a list.
 - **Flag a bad position.** If a passage the author wants at a certain place breaks the flow there, say so and propose a better place.
 - **Theory chapters stay theory.** Details of how the thesis applies a method belong in the methods chapter.
