@@ -18,3 +18,4 @@ Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to 
 - **Section:** number plus heading where short ("1 Introduction", "§ 19 (2) sentence 1").
 - **Passage:** a complete quoted sentence or clause; long ones as start … end, enough to find and highlight it.
 - Findings and fixes go below the table, not into it.
+- **Large tables** (a long section, dozens of rows): do not print them whole in the chat. Either give them piece by piece (one subsection per message) or write them to a separate Markdown file in the temporary-files folder (for example `temp/<file>_citations.md`) and name the file, so a repeated output does not cost the whole table again.
