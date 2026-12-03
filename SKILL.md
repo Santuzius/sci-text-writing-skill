@@ -9,7 +9,7 @@ A review checks four things for every sentence that borrows from a source: it is
 
 ## Workflow
 
-1. **Read the target file fresh from disk** before every edit. Authors often edit in parallel; never edit from an earlier read.
+1. **Read the target file fresh from disk** before every edit. Authors often edit in parallel; never edit from an earlier read. Replace only the target passage and never write the whole file back, so parallel edits survive; check afterwards that the edit is there.
 2. **Collect the source texts.** For every citation key in the section, find the source text the citation points to. Keep text extractions in `<temporary files>/sources/<citekey>.txt`. If a skill for managing temporary files is available, follow its layout and extraction steps. Locate the original via the bibliography entry (the reference manager's `file` field, DOI or URL). Check against these local copies, never against memory or an abstract.
 3. **Check each borrowed sentence** against its exact source passage:
    - *Support:* the claim, numbers, scope and certainty match the source. Flag overstatement ("always", superlatives, "only"), dropped conditions and claims the source does not make.
