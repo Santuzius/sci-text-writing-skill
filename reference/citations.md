@@ -15,6 +15,9 @@ Written for numeric styles (IEEE, Vancouver), where a citation is a bracketed nu
 - **Authors as subject:** use the author-naming form (`\textcite`) only when the authors act in the sentence ("Smith et al. show …"). When the source is only the origin ("according to …", "a rule of thumb"), cite normally before the period. Inside a paragraph cited as a whole, name the authors without a number (`\citeauthor`) and leave the number to the final citation.
 - **Tables and figures adapted from a source:** "after [n, Fig. 4]" in the long caption, not in the running text. The short caption for the list of figures stays without a citation.
 - **Common knowledge** for the intended reader needs no citation; over-citing basics reads as padding. Facts the reader cannot check without the source always need one.
+  - **What counts as basics is the author's decision:** usually the degree the text builds on (for example a B.Eng. in electrical engineering and information technology) plus named lecture scripts. If it is not known for the project, ask once, also whether the scripts are available as files, and remember the answer (in the project's memory, if the agent has one).
+  - **Look it up in the script before adding a citation** to a definition, textbook formula or standard method. If it is there, leave it uncited. Do not remove a citation the author placed on a basic; mention it instead.
+  - Write basics as a short reminder, not as a new explanation.
 
 ## Pinpoints
 
