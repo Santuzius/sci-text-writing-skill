@@ -4,6 +4,8 @@ The author uses this table to find and highlight the cited passages in the sourc
 
 Heading `## Passages to mark (<section label>)`, then one line: "Pages refer to the PDFs in the reference manager. Where a cell holds one number, the printed page equals the PDF page."
 
+German wording: heading `## Stellen zum Markieren (<label>)`, line "Die Seiten beziehen sich auf die PDFs in der Literaturverwaltung. Wo eine Zelle nur eine Seitenzahl hat, ist die gedruckte Seite gleich der PDF-Seite.", columns "Satz in <file>", "Cite im Text", "PDF / gedr. Seite", "Abschnitt", "Zu markieren (Wortlaut)", entries "ebd.", "kein Cite", "eigene Folgerung", "Webseite", "Webbuch, Kap. N".
+
 | Sentence in <file> | Citation in text | PDF / printed page | Section | Passage to mark (verbatim) |
 |---|---|---|---|---|
 | Self-consumption is the share of … the owner uses directly. | Luthander et al., Sec. 1 and 1.1 | 2 / 81 | 1 Introduction | "Self-consumption is in this paper defined as …" |

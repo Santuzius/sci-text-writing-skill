@@ -45,4 +45,4 @@ For a long section, subagents can compare sentences with sources in parallel. Gi
 
 ## Judging the author's own text
 
-When the author asks whether their wording is right: judge it against the source and the rules, not against how you would phrase it. Correct in substance means correct; say so in one line. Propose a change only for a factual error, a broken rule, a misattributed source or a sentence the reader cannot follow.
+When the author asks whether their wording is right: judge it against the source and the rules, not against how you would phrase it. Correct in substance means correct; say so in one line. Propose a change only for a factual error, a broken rule, a misattributed source or a sentence the reader cannot follow. Before calling a statement wrong, compare it with the source's exact definitions. When the author asks to check a passage they just wrote, name each issue in one line with its reason and leave the fixing to them: no rewritten paragraphs, no swapped examples. Only typos are fixed directly.

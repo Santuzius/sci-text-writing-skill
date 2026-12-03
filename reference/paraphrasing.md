@@ -40,6 +40,7 @@ Source: "Battery degradation accelerates at high temperatures, so manufacturers 
 
 ## Pitfalls when rewording
 
+- Write natural, fluent prose. A thesaurus-swapped sentence that reads as artificially reworded is as bad as one too close to the source.
 - Keep the register of the field. Do not trade a technical term for a metaphor or a colloquialism to escape the source's wording ("sets the pace", "slips through", "make money" in a technical text are worse than the original term).
 - Keep the terms the text itself has introduced. If an earlier section defined "aggregation level", use it instead of a looser phrase.
 - Do not change the strength of the claim while rewording. "Is an indicator of" must not become "proves".
