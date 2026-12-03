@@ -8,12 +8,12 @@ German wording: heading `## Stellen zum Markieren (<label>)`, line "Die Seiten b
 
 | Sentence in <file> | Citation in text | PDF / printed page | Section | Passage to mark (verbatim) |
 |---|---|---|---|---|
-| Self-consumption is the share of … the owner uses directly. | Luthander et al., Sec. 1 and 1.1 | 2 / 81 | 1 Introduction | "Self-consumption is in this paper defined as …" |
+| Self-consumption is the share of … the owner uses directly. | Luthander et al. 2015, Sec. 1 and 1.1 | 2 / 81 | 1 Introduction | "Self-consumption is in this paper defined as …" |
 | Raising it pays off when … | ibid. | 2 / 81 | 1.1 | "since the FiT fell below the retail price …" |
 | Only consumers with … can use this. | no citation | – | – | own conclusion |
 
 - **Sentence:** the wording of the text itself (start … end, or the clause the row covers), never a line number with a paraphrase.
-- **Citation:** a readable short form (author, pinpoint), "ibid." when the row above has the same citation; no LaTeX keys.
+- **Citation:** a readable short form of author, year and pinpoint, as the citation would render in an author-year style (`Holm 1979, S. 65`, `Fahrmeir et al. 2024, Abschn. 10.3`), with "et al." following the document's `maxcitenames` (with `maxcitenames=1` also for two authors); "ibid." when the row above has the same citation; no LaTeX keys.
 - **One row per supported part:** split a sentence into several rows when different source passages back its parts.
 - **Grouped by subsection:** when the section has subsections, insert a bold heading row with the subsection title before its rows (`| **Deep Learning** | | | | |`), in the order of the text, so the author can find the rows for the part being marked.
 - **Every sentence of the section appears:** go through the section sentence by sentence; each uncited sentence of the writer gets its own "no citation" row with the reason (own conclusion, own example, common knowledge, definition, cross-reference, transition). For basics name where they are taught ("basics (lecture script X, Eq. 11.16)"). These rows are a fixed part of the table, not an optional extra, so the author sees which sentences carry no source.
