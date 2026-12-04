@@ -29,4 +29,6 @@ Written for numeric styles (IEEE, Vancouver), where a citation is a bracketed nu
 
 ## Cross-references inside the text
 
+A fact the text has already stated with its citation in an earlier chapter (usually the theory chapter) is not cited again later, for example in the methods chapter: the later sentence points back with a cross-reference to that section and drops details such as dates that only the earlier passage needs. Use the earlier passage's wording for the same thing.
+
 A reference from a section to the immediately preceding or following section of the same level can be written out ("in the next section") instead of being linked. From a subsection the link stays, because "the next section" would be ambiguous there.
