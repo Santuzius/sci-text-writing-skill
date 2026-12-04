@@ -9,7 +9,6 @@ These rules are the manual fallback when no humanizer tool is used (see step 5 o
 - **No semicolons.** Colons only before formulas, lists or a real enumeration, not as a connector between clauses.
 - **Plain words.** Replace inflated phrasing with the simple verb ("provides information about" → "shows"; "furthermore, nevertheless, moreover" → drop or "also").
 - **Say it once.** A statement the previous sentence already carries goes.
-- **No tacked-on contrast.** "X, not Y" (German „X, nicht Y“) is a typical AI pattern, precisely when it is a real contrast: write "not Y, but X" („nicht Y, sondern X“), or drop the negated part when "only" already carries it.
 - **Mix sentence lengths.** Break long chains, but join closely related sentences with "because", "and", "so that" or a relative clause, and leave a very short sentence now and then. Chopping everything into equally short sentences reads just as artificial. Target: mean around 15 words, few sentences above 30, burstiness (standard deviation / mean of sentence length) around 0.5.
 - **No colloquial tone** when simplifying.
 - **Linking words** ("also", "therefore", "thus"; German "auch", "ebenso", "deshalb", "damit", "also") need a referent the reader can see just before. If the link exists only in the writer's head (for example "auch" meaning "even the paired difference"), state it or drop the word.
