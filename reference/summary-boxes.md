@@ -4,6 +4,8 @@ Use these rules only when the author or the project explicitly asks for summary 
 
 ## Content
 
+- **A box adds to the detailed overviews, it never replaces them.** Per-item tables or lists in the sections (for example a table of properties for each model, with a source on every row) stay where they are; the box only condenses them. Never delete or merge such overviews into the box.
+- **Refer to sections and their detailed tables, not to sources.** The box carries no citations: each value is cited where it first appears in the referenced section, and the box points there (in its lead-ins or its caption, for example "condensed from Tables 3.4 to 3.8"). A value that appears only in the box needs a home in its section first.
 - **Open with one short line saying what the box shows**, for example "Models selected for the evaluation:". Without it the reader cannot place the box.
 - **Keep only what later sections use.** For each row or point, find the passage that needs it (a method step, a metric, a decision rule). If none does, drop it. Details that only the section's prose needs (byte sizes, mechanisms, history of versions) stay in the prose.
 - **When a row is dropped, fix every reference to it**, such as "the row 'Output' in Table X" elsewhere in the text.
@@ -13,6 +15,8 @@ Use these rules only when the author or the project explicitly asks for summary 
 
 - **Mix forms where it helps:** bullet points for a single item, a table for several items compared on the same properties. A box need not be a table.
 - **Give each group a bold lead-in with a reference to its section or sections**, for example "**LightGBM** (Section 3.4.1):" and "**TSFMs**, selected by GIFT-Eval (Sections 3.4.2 to 3.4.7):". The lead-in also says how the group was chosen, if that differs between groups.
+
+- **Let the box break between groups, not inside them.** Wrap each group (its lead-in together with its bullets or its table, caption and notes) in an unbreakable unit, such as a `minipage` of full line width inside a breakable box, so a page break can only fall between groups.
 
 ## Values
 
