@@ -23,8 +23,25 @@ A review checks four things for every sentence that borrows from a source: it is
    - If one is available, run it on each changed file as a whole, not only on the sentences you changed, since unchanged sentences in a reviewed section are part of the review too; act on its hits where they are real; a hit is a hint, not a ban. Run it again after every later change to the text, small follow-up edits included, and after splitting or merging sentences keep the change only if the numbers get better.
    - If none is available, the first time in a project suggest to the user to set one up and use it, and wait for the answer. Ask once per project and remember the answer (in the project's memory, if the agent has one).
    - Only if the user declines, apply the rules in [reference/style.md](reference/style.md) by hand. They also define the targets the humanizer's numbers are read against.
-6. **Build once per batch.** After a section or before a commit, compile and check for undefined references and citations and for overfull lines in the changed files. Do not rebuild after every single wording fix.
-7. **Report:** the changed passages as code snippets, then the findings that need the author's decision, one plain line per issue with its reason. Before listing a point as open, settle everything you can check yourself (the source code behind a paper, another passage or appendix of the source, the documentation) and report only the result; open points are only decisions that belong to the author and questions the available material cannot answer. Settle these open points with the author first; give the citation table ([reference/table-format.md](reference/table-format.md)) only once they are resolved, so it shows the final wording and is not output twice.
+6. **Plainness pass.** Read each reviewed section as its intended reader and check it against [Convoluted text](#convoluted-text) below; report each hit with a proposed rewrite.
+7. **Build once per batch.** After a section or before a commit, compile and check for undefined references and citations and for overfull lines in the changed files. Do not rebuild after every single wording fix.
+8. **Report:** the changed passages as code snippets, then the findings that need the author's decision, one plain line per issue with its reason. Before listing a point as open, settle everything you can check yourself (the source code behind a paper, another passage or appendix of the source, the documentation) and report only the result; open points are only decisions that belong to the author and questions the available material cannot answer. Settle these open points with the author first; give the citation table ([reference/table-format.md](reference/table-format.md)) only once they are resolved, so it shows the final wording and is not output twice.
+
+## Convoluted text
+
+Part of every review, and the answer whenever the author asks whether a passage is too convoluted or too contrived. Check structure first, then wording:
+
+- **One topic per subsection.** A block on another topic inside a section (for example which inputs the models receive, inside a section on data splits) becomes its own subsection, so related definitions follow one another.
+- **Things next to their explanation.** A figure or display equation follows the paragraph that explains it, not the end of the section.
+- **An introduction for a section with subsections:** a few sentences that define the terms used across the subsections (for example what is compared) and say what each subsection does. A term defined there is later only extended, not introduced again.
+- **No announcements.** A sentence that only says what follows ("The staggering weighs two things.") goes.
+- **Plain terms instead of images.** Metaphors for technical facts ("staircase", "as a package", "dominate the history") become the plain statement.
+- **Say it once.** A sentence that restates the previous one, gives the negative of a reason just stated, follows trivially from the sentence before, or repeats a table note or a rule defined in a later section, goes.
+- **Claims at the strength of the method.** "Two weeks separate patterns from outliers" becomes "two weeks reduce the effect of single days".
+- **Name the referent.** "The finding", "the basis", "there" pointing several paragraphs back name what they mean, and a base or condition is named before the sentence that relies on it.
+- **Clear scope in lists.** In "A, B and C after adaptation" say whether the condition holds for C alone.
+
+Report each hit in one line with the reason and the proposed rewrite as a snippet; apply after the author agrees.
 
 ## Writing or rewording
 
