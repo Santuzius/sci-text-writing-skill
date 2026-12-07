@@ -15,7 +15,7 @@ Use these rules only when the author or the project explicitly asks for summary 
 
 - **Mix forms where it helps:** bullet points for a single item, a table for several items compared on the same properties. A box need not be a table.
 - **Give each group a bold lead-in with a reference to its section or sections**, for example "**LightGBM** (Section 3.4.1):" and "**TSFMs**, selected by GIFT-Eval (Sections 3.4.2 to 3.4.7):". The lead-in also says how the group was chosen, if that differs between groups.
-- **Let the box break between groups, not inside them.** Wrap each group (its lead-in together with its bullets or its table, caption and notes) in an unbreakable unit, such as a `minipage` of full line width inside a breakable box, so a page break can only fall between groups.
+- **No gaps, no split frames.** A box that fits on one page stays whole and floats to the top of a page, so the following text fills the space before it (in LaTeX an unbreakable box inside `table[!tp]`; under `floatrow` add `\RawFloats`, or the caption moves out of the box). Only a box longer than a page breaks, and then between groups, never inside one.
 
 ## Values
 
