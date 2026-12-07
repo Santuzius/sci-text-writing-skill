@@ -39,6 +39,10 @@ When the author asks to shorten ("distill") a section, in addition to the checks
 - Move a sentence to where it is used rather than keeping a bridge that only announces it.
 - Keep defined terms of the field and terms the text has already introduced (for example a term defined in an earlier section). Shortening must not replace them with vaguer words.
 
+## Summary boxes
+
+Only when the author or the project explicitly asks for summary boxes: build and review them by [reference/summary-boxes.md](reference/summary-boxes.md). Otherwise do not load that file and do not add such boxes.
+
 ## Large sections
 
 For a long section, subagents can compare sentences with sources in parallel. Give each the paraphrasing rule, the source paths and the instruction to report only borderline and improper items with the source passage verbatim. Verify every finding against the source yourself before editing; a subagent's verdict is a lead, not a result.
