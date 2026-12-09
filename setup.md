@@ -8,7 +8,7 @@ Run this once per user before the first task, when the global agent instructions
 2. **Ask once.** Show the table below with a column "found", say what each tool is for, and ask in one question which to install. Recommended ones are preselected; the user can take all, some or none.
 3. **Install** the chosen ones by the instructions in [sci-text-tools](https://github.com/Santuzius/sci-text-tools), for the detected operating system. Run the commands yourself where you can; name the steps the user must do (installers, the Zotero plugin dialog). Ask whether the humanizer should use a word list of the user's own (`HUMANIZER_WORDLIST`, see the humanizer README). New MCP servers appear only in a new session: say so at the end.
 4. **Companion skills.** Show the second table and ask which to install, and which of them to import so they are loaded in every session.
-5. **Record.** Show the section (template below) and write it to the global instructions file after the user agrees; extend an existing `## sci-text tools` section instead of adding a second one. Then continue with the task the user asked for.
+5. **Record.** Show the full text of the section (template below) in the question that asks for approval, since the question dialog may be all the user sees, and write it to the global instructions file after the user agrees; extend an existing `## sci-text tools` section instead of adding a second one. Then continue with the task the user asked for.
 
 The user can edit the section at any time; deleting it repeats the setup. Never ask again about a tool listed under "Declined".
 
