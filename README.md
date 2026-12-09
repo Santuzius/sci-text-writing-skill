@@ -12,8 +12,11 @@ Written for Claude Code; the `SKILL.md` format is also read by other agents.
 - `reference/table-format.md`: the citation table.
 - `reference/writing.md`: rules for new or reworked passages, including results chapters and notation.
 - `reference/style.md`: style rules, with a section on German prose. They are the fallback when no humanizer is used.
+- `setup.md`: the first-use setup of tools and companion skills.
 
-For the style pass the skill works best with a humanizer, an MCP server or skill that measures sentence lengths and burstiness or flags typical AI vocabulary. If none is available, the agent suggests setting one up the first time and falls back to the manual rules only if you decline. Options include:
+On its first use the skill asks which tools you want, helps install them and records the choice with the purpose of each tool in your global agent instructions (`~/.claude/CLAUDE.md`), so it does not ask again; see [setup.md](setup.md). The tools and their installation for Linux, macOS and Windows are in [sci-text-tools](https://github.com/Santuzius/sci-text-tools): a local humanizer with a German word list you can replace by your own, Zotero, and Obsidian for reading the citation tables.
+
+For the style pass the skill works best with a humanizer, an MCP server or skill that measures sentence lengths and burstiness or flags typical AI vocabulary. If you decline one, the agent applies the manual rules instead. Besides the one in sci-text-tools, options include:
 
 - [blader/humanizer](https://github.com/blader/humanizer): removes signs of AI-generated writing.
 - [MohamedAbdallah-14/unslop](https://github.com/MohamedAbdallah-14/unslop): removes named AI writing tells, with a lint mode that audits without rewriting.
