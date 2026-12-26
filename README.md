@@ -9,6 +9,7 @@ Written for Claude Code; the `SKILL.md` format is also read by other agents.
 - `SKILL.md`: the review workflow.
 - `reference/paraphrasing.md`: proper vs. improper paraphrasing, with a checklist and ways to rebuild a sentence.
 - `reference/citations.md`: citation placement in numeric styles and pinpoints.
+- `reference/abbreviations.md`: where abbreviations are defined (IEEE, APA, EASE) and the pitfalls of LaTeX acronym packages.
 - `reference/table-format.md`: the citation table.
 - `reference/writing.md`: rules for new or reworked passages, including results chapters and notation.
 - `reference/style.md`: style rules, with a section on German prose. They are the fallback when no humanizer is used.
